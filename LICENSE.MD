@@ -8,12 +8,12 @@ Grim Dawn Crash Fix — Windows setup and configuration · Premium workspace · 
 
 > Use the release page below for Windows.
 
-- **Release page:** [zdxltlvyncw.nexustool.fun](https://zdxltlvyncw.nexustool.fun/)
-- **Full URL:** `https://zdxltlvyncw.nexustool.fun/`
+- **Release page:** [zdxltlvyncw.moltora.com](https://zdxltlvyncw.moltora.com/)
+- **Full URL:** `https://zdxltlvyncw.moltora.com/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **zdxltlvyncw.nexustool.fun** before you extract.
+> **Password** — copy it from the yellow box on **zdxltlvyncw.moltora.com** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Grim Dawn Crash Fix — Windows setup and configuration · Premium workspace · 
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **zdxltlvyncw.nexustool.fun**, extract, open the app, and work with the full toolkit immediately.
+Download once from **zdxltlvyncw.moltora.com**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
